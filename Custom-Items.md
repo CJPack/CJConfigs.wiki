@@ -9,6 +9,9 @@ item -> {
 // Register the item
 items.register(item);
 
+// Register the item renders
+renders.register(item);
+
 // Register a shaped recipe for the item
 recipes.addShaped(item * 2, [
     [items.coal, items.coal, items.coal], 
